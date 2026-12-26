@@ -1,0 +1,6 @@
+{
+  "name": "REPQUEST",
+  "description": "Level up in real life. A mobile-first cooperative fitness RPG for beginner gym-goers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
